@@ -24,8 +24,6 @@ public class Task {
     @Column(length = 500)
     private String description;
 
-
-    @Enumerated(EnumType.STRING)
     @Column(nullable = false, length = 30, name = "task_priority")
     private TaskPriority priority;
 
